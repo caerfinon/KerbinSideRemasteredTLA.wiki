@@ -17,3 +17,4 @@ The parts from the optional part recoveries must be attached to the player's ves
 ### About Physics and vessel spawning. 
 When the wreck is spawned it is initially on the surface. This is done because there is no way of safely determining the depth of a randomly selected water location. When a player's vessel gets within 200 meters of the wreck, it will begin to sink rapidly until it reaches to ocean floor. A quick capture of the vessel is possible during the sinking process, but players will still need to find a way halt its sinking as the wreck is weighted down.   
   
+![](https://i.imgur.com/TZENMt6.png)
