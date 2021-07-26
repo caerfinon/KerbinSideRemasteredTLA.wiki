@@ -27,7 +27,7 @@ The two mods **KSC Harbor** and **Water Launched Sites** which are required inst
 There are eight underwater exploration sites available. Two are provided by the mod **Water Launched Sites** and six additional sites are newly created for this mod. These sites are part of the Exploration missions.     
 
 
-## Mods for working Underwater
+## Mods For Making Aquatic Life Bearable
 
 Working underwater in just the stock Kerbal Space Program poses some problems. Things do not generally sink very well. To combat that there are a number of mods that make the process of diving underwater easier and players are free to use them or not at their discretion. 
 
