@@ -9,9 +9,9 @@ This mod is a collection of contract missions that focus around activities in th
 
 There are currently three broad types of missions offered by KSRTLA and the are: 
 
-* [Exploration Missions](https://github.com/caerfinon/KerbinSideRemasteredTLA/wiki/Kerbin-Underwater-Marine-Agency-(KUMA)): Surveys and site dive missions offered bu KUMA (Kerbin Underwater Marine Agency)
+* [Exploration Missions](https://github.com/caerfinon/KerbinSideRemasteredTLA/wiki/Kerbin-Underwater-Marine-Agency-(KUMA)): Surveys and site dive missions offered by KUMA (Kerbin Underwater Marine Agency)
 * [Salvage/Rescue Missions](https://github.com/caerfinon/KerbinSideRemasteredTLA/wiki/Deepsea-Salvage): Aircraft wrecks of different sizes submerged in the oceans with Kerbals trapped inside offered by Deep Sea Salvage
-* [Coast Guard Missions](https://github.com/caerfinon/KerbinSideRemasteredTLA/wiki/United-Knations-Coast-Guard): Coastal patrols and rescue of shipwrecked Kerbals at sea offered bu the United Knations Coast Guard
+* [Coast Guard Missions](https://github.com/caerfinon/KerbinSideRemasteredTLA/wiki/United-Knations-Coast-Guard): Coastal patrols and rescue of shipwrecked Kerbals at sea offered by the United Knations Coast Guard
 
 All missions, with the exception of the initial KUMA Dive Certification Test, are designed to be completed by new or already deployed vessels. The recovery requirements are set to be only the rescued Kerbals and the potential salvage from recovered wrecks. This allows players to keep naval assets on station around the globe to respond to events as they arise if this is the play style they choose
 
