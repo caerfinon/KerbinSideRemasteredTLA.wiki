@@ -48,4 +48,5 @@ The **Bon Voyage** mod allows you to plot a long journey by targets, way-points 
 
 Getting around also requires vessels. I've created a KerbalX Hanger of crafts that I have found useful - [Caerfinon's list of useful naval vessels](https://kerbalx.com/hangars/137753) 
 
+![](https://i.imgur.com/JSwWMBy.png)
 
