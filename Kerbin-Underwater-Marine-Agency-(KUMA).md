@@ -12,4 +12,4 @@ KUMA is the organization that dedicates itself to Kerbin maritime and naval hist
 
 * **Site Dive** - A site dive is a variation on the Survey Ship mission. The beginning and ending are the same, however the dive portion of the mission requires the exploration of a KK underwater site at one of eight location on Kerbin.
  
-   
+![](https://i.imgur.com/TEegOCS.png)
