@@ -46,6 +46,6 @@ The **Bon Voyage** mod allows you to plot a long journey by targets, way-points 
 
 * **Bon Voyage** - [SpaceDock](https://spacedock.info/mod/950/BonVoyage) - Make your wheels rolling and ships rowing
 
-
+Getting around also requires vessels. I've created a KerbalX Hanger of crafts that I have found useful - [Caerfinon's list of useful naval vessels](https://kerbalx.com/hangars/137753) 
 
 
