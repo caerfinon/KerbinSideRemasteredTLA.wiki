@@ -6,7 +6,7 @@ This organization specializes in underwater recovery and rescue operations.
 
 ## Missions Offered
 
-There are three missions offered by this organization. The main difference between them is the size of the aircraft wrecks that are involved. Small wrecks are based on stock Mk1 parts, Medium wrecks are based on Mk2 parts and Large wrecks are based on Mk3 parts. The missions spawn a wreck at a location near a randomly selected port and each wreck contains a number of Kerbal tourists that need to be rescued. As tourists cannot EVA from the wrecks, players will need to grab/dock with the wreck in order to save them. 
+There are three missions offered by this organization. The main difference between them is the size of the aircraft wrecks that are involved. Small wrecks are based on stock Mk1 parts, Medium wrecks are based on Mk2 parts and Large wrecks are based on Mk3 parts. The missions spawn a wreck at a location near a randomly selected port and near the wreck are a number of Kerbals that abandoned the aircraft need to be rescued. [changed in v1.04.] 
 
 It is not required that the player salvage the wreck, but additional rewards are available if the wreck is surfaced and returned to the originating port for recovery with the rescued kerbals. 
 
