@@ -18,7 +18,7 @@ All missions, with the exception of the initial KUMA Dive Certification Test, ar
 ## Kerbal Kontructs Changes
 
 ### Harbours
-This mod adds a water launch site to the Dusty Island location from Kerbin Side Remastered. Harbours for Naval Air Stations are provided if you have Kerbinside Remasetered GAP installed. Included with this mod are ten additional Water launched sites placed throughout Kerbin as Coast Guard bases. Each of the locations is equipped with a method of refueling through a local KK Merchant facility. 
+This mod adds a water launch site to the Dusty Island location from Kerbin Side Remastered. Harbours for Naval Air Stations are provided if you have Kerbinside Remasetered GAP installed. Included with this mod are ten additional Water launched sites placed throughout Kerbin as Coast Guard bases. Each of the locations is equipped with a method of refueling through a local KK Merchant facility. If the mod PANocean Canal is present, then the harbours at Gatun and Miraflores can be used as launchsites and recovery locations.  
 
 The mod **Water Launched Sites** is a required installations to add port facilities to the Kerbin Space Center location and other KK statics 
 
